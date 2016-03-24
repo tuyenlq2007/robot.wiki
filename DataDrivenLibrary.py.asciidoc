@@ -1,0 +1,19 @@
+import os
+import sys
+import subprocess
+
+
+class LoginLibrary:
+
+    def __init__(self):
+        self._sut_path = os.path.join(os.path.dirname(__file__),
+                                      '..', 'sut', 'login.py')
+        self._status = ''
+
+    def create_user(self, username, password):
+        self._status = 'SUCCESS'
+
+    def status_should_be(self, expected_status):
+        if expected_status != self._status:
+            raise AssertionError("Expected status to be '%s' but was '%s'"
+                                  % (expected_status, self._status))
