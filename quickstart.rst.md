@@ -556,3 +556,4 @@ User` is mapped to actual implementation of method
 .. _Easy Install: http://peak.telecommunity.com/DevCenter/EasyInstall
 .. _reStructuredText: http://docutils.sourceforge.net/rst.html
 .. _Pygments: http://pygments.org/
+***
