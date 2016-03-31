@@ -2,16 +2,16 @@ import os
 import sys
 import subprocess
 
+from selenium import webdriver
 
 class TestingBot:
 
-    def __init__(self):
-        self._sut_path = os.path.join(os.path.dirname(__file__),
-                                      '..', 'sut', 'login.py')
+    def __init__(self):        
         self._status = ''
 
-    def login_user(self, url, username, password):
-        self._status = 'SUCCESS'
+    def login_user(self, url, username, password):        
+		browser = webdriver.Firefox()
+		browser.get('http://seleniumhq.org/')
 
     def logout(self):
 	    self._status = 'SUCCESS'
