@@ -54,6 +54,11 @@ An alternative is executing the pip module using the selected Python version dir
 
 On Windows you can download an appropriate installer from wxPython download page. For more information about the installation see http://wxpython.org pages in general.
 
+
+### INSTALL SELENIUM
+
+pip install robotframework-selenium2library
+
 ## Executing Ride
 
 After a successful installation RIDE can be started from the command line by running ride.py. 
