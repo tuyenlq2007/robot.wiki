@@ -11,3 +11,7 @@ pybot quickstart.html
 pybot quickstart.rst
 
 pybot datadriven.rst
+
+pybot datadriven1.rst
+
+pybot selenium.rst
