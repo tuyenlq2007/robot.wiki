@@ -1,0 +1,16 @@
+class TestSuit:
+
+    def __init__(self):
+		self._status = ''
+		self._page_info = ''
+
+    def get_page_info(self, page_info):        
+		self._page_info = page_info
+
+    def do_nothing(self):        
+		self._status = ''
+
+    def compare_page_info(self, expected_info):
+        if expected_info != self._page_info:
+            raise AssertionError("Expected status to be '%s' but was '%s'"
+                                  % (expected_info, self._page_info))							  
