@@ -3,24 +3,25 @@
 
 		final WebDriver driver = new ChromeDriver();
 		 driver.get("https://www.hipmunk.com/");
-		 String sXpath="//input[@class='FlightSearchForm__from FlightSearchForm__autocomplete-input FlightSearchForm__primary App__input']";
+		 String sXpath="//input[@class='FlightSearchForm__form-type']";
 		 
 		 WebElement element = driver.findElement(By.xpath(sXpath));
-		 ((JavascriptExecutor)driver).executeScript("arguments[0].checked = true;", element);
-		 //element.click();
-		 String text = "Hello World";
+		 element.click();
+		 Thread.sleep(3000);
+		 String text = "A";
 		 StringSelection stringSelection = new StringSelection(text);
 		 Clipboard clipboard = Toolkit.getDefaultToolkit().getSystemClipboard();
 		 clipboard.setContents(stringSelection, stringSelection);
 
 		 Robot robot = new Robot();
+		 robot.keyPress(KeyEvent.VK_TAB);
+		 robot.keyRelease(KeyEvent.VK_TAB);
 		 robot.keyPress(KeyEvent.VK_CONTROL);
 		 robot.keyPress(KeyEvent.VK_V);
 		 robot.keyRelease(KeyEvent.VK_V);
 		 robot.keyRelease(KeyEvent.VK_CONTROL);
 		 
-		    Thread.sleep(3000);
-			 driver.quit();
-
+		Thread.sleep(3000);
+		driver.quit();
 
 </code></pre>
