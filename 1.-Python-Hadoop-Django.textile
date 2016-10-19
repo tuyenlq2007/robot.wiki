@@ -1,4 +1,20 @@
 #element not visible=> click on visible, tab and sendkeys string
+
+#using javascript
+<pre><code>
+
+		final WebDriver driver = new ChromeDriver();
+		 driver.get("https://www.hipmunk.com/");
+		 String sXpath="//div[contains(@class,'FlightSearchForm__roundtrip-container')]/form/div/div/div/input";
+		 String s = "function getElementByXpath(path) { return document.evaluate(path, document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue;};getElementByXpath(" + '"' + sXpath +'"' + ").value='A';";
+		 JavascriptExecutor js =(JavascriptExecutor)driver;
+		 js.executeScript(s);
+		Thread.sleep(3000);
+		driver.quit();
+			 
+</code></pre>
+
+#using awt
 <pre><code>
 
 		final WebDriver driver = new ChromeDriver();
