@@ -1,11 +1,12 @@
 #element not visible
-<pre><code><pre><code>
+<pre><code>
 
 		final WebDriver driver = new ChromeDriver();
 		 driver.get("https://www.hipmunk.com/");
 		 String sXpath="//input[@class='FlightSearchForm__from FlightSearchForm__autocomplete-input FlightSearchForm__primary App__input']";
 		 
 		 WebElement element = driver.findElement(By.xpath(sXpath));
+		 ((JavascriptExecutor)driver).executeScript("arguments[0].checked = true;", element);
 		 //element.click();
 		 String text = "Hello World";
 		 StringSelection stringSelection = new StringSelection(text);
@@ -22,4 +23,4 @@
 			 driver.quit();
 
 
-</code></pre></code></pre>
+</code></pre>
