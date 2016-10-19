@@ -1,4 +1,4 @@
-#element not visible
+#element not visible=> click on visible, tab and sendkeys string
 <pre><code>
 
 		final WebDriver driver = new ChromeDriver();
