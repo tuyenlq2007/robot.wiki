@@ -1,0 +1,43 @@
+
+	*python, Hadoop
+	PyDoop	
+	http://www.slideshare.net/EdurekaIN/python-for-big-data-analytics-48473638?next_slideshow=1
+		http://www.cloudera.com/get-started/cloudera-live.html
+		http://www.drdobbs.com/database/pydoop-writing-hadoop-programs-in-python/240156473
+	ANACONDA AND CLOUDERA
+		https://www.continuum.io/blog/developer-blog/making-python-hadoop-easier-anaconda-and-cloudera	
+		
+	
+	
+	http://www.slideshare.net/DonaldMiner/hadoop-with-python
+	Writing an Hadoop MapReduce Program in Python
+		http://www.michael-noll.com/tutorials/writing-an-hadoop-mapreduce-program-in-python/
+	Python Frameworks for Hadoop
+		http://blog.cloudera.com/blog/2013/01/a-guide-to-python-frameworks-for-hadoop/
+		"Hadoop Streaming"
+	hadoop data analysis + python
+		http://www.slideshare.net/continuumio/high-performance-hadoop-with-python-webinar	
+		Pandas+Dask+HDFS
+	
+		
+	*bigdata python vs java	
+	http://www.slideshare.net/EdurekaIN/python-for-big-data-analytics
+	
+	In my opinion, I think you should use Python as there are some useful libraries out there, such as NumPy, which has most it’s implementation written in C/C++.
+	Another added benefit of Python is if your code suffers in performance, you can always port it over to C/C++ and create bindings from Python to the C/C++ code
+	https://www.continuum.io/why-python
+	However, for text parsing, large data set manipulation, and coding my own algorithms I much prefer Python in combination with the Numpy, Scipy, and Pandas packages.
+	http://www.javachain.com/data-analysis-using-python
+	How am i going to use that in Python in the form of Data Frames.
+	
+	
+		
+	*robot framework, hadoop
+	
+	*hadoop django
+		http://archive.cloudera.com/cdh/3/hue/sdk/sdk.html
+			HUE provides some APIs for interacting with Hadoop. Most noticeably, there are python file-object-like APIs for interacting with HDFS. These APIs work by making Thrift calls to "plug-ins" running inside the Hadoop daemons. The Hadoop administrator must enable these plug-ins.
+	
+	*selenium django, robot framework
+		pip install django_selenium	
+		https://www.safaribooksonline.com/blog/2012/11/23/writing-a-selenium-test-framework-for-a-django-site-part-3/
